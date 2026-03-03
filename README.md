@@ -94,17 +94,3 @@ This system can be used for:
 - 🧠 AI-based item matching
 
 ---
-
-## 👨‍💻 Author
-
-Developed by @pranavgugale26
-
-If you found this project useful, please consider giving it a ⭐ on GitHub!
-
----
-
-## 📜 License
-
-This project is open-source and available for educational purposes.
-
----
