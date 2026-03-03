@@ -97,7 +97,7 @@ This system can be used for:
 
 ## 👨‍💻 Author
 
-Developed by Pranav Gugale
+Developed by @pranavgugale26
 
 If you found this project useful, please consider giving it a ⭐ on GitHub!
 
