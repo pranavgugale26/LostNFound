@@ -30,31 +30,6 @@ It allows students to report lost or found items, upload images, and track item 
 
 ---
 
-## 📂 Project Structure
-
-LostNFound/
-│
-├── app.py
-├── database.db
-├── requirements.txt
-│
-├── static/
-│ ├── css/style.css
-│ ├── js/main.js
-│ └── images/
-│
-├── templates/
-│ ├── base.html
-│ ├── login.html
-│ ├── signup.html
-│ ├── dashboard.html
-│ └── add_item.html
-│
-└── uploads/
-
-
----
-
 ## ⚙️ Installation & Setup
 
 ### 1️⃣ Clone the Repository
@@ -62,24 +37,74 @@ LostNFound/
 ```bash
 git clone https://github.com/your-username/LostNFound.git
 cd LostNFound
+````
 
 ### 2️⃣ Create Virtual Environment (Recommended)
 
 ```bash
 python -m venv venv
 venv\Scripts\activate
+````
 
 ### 3️⃣ Install Dependencies
 
 ```bash
 pip install -r requirements.txt
+````
 
 ### 4️⃣ Run the Application
 
 ```bash
 python app.py
+````
 
-Open in browser:
+### Open in browser:
 
 ```bash
 http://127.0.0.1:5000/
+````
+
+## 💡 How It Works
+
+1. Students create an account using their college email.
+2. They can report a Lost or Found item.
+3. Add details like description, location, contact info, and upload an image.
+4. Items are visible on the dashboard.
+5. Once resolved, items can be marked as found and removed automatically.
+
+---
+
+## 🎯 Use Case
+
+This system can be used for:
+- College campuses
+- Hostels
+- University libraries
+- College fests & events
+- Student communities
+
+---
+
+## 📌 Future Improvements
+
+- 🔍 Advanced search & filter options
+- 📩 Email notifications
+- 📱 Improved mobile responsiveness
+- 🔔 Real-time alerts
+- 🧠 AI-based item matching
+
+---
+
+## 👨‍💻 Author
+
+Developed by Pranav Gugale
+
+If you found this project useful, please consider giving it a ⭐ on GitHub!
+
+---
+
+## 📜 License
+
+This project is open-source and available for educational purposes.
+
+---
