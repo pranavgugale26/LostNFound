@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- 👋 Greeting -->
+<h2 class="greet">👋 Hi, {{ user }}</h2>
+<p class="subtext">Here’s what’s happening around your campus</p>
+
+<!-- 🔔 Alert -->
+{% if recent > 0 %}
+<div class="alert">⚠ {{ recent }} items reported in the last 6 hours</div>
+{% endif %}
+
+<!-- 🧭 Categories -->
+<div class="categories">
+  <div class="cat-card">🎧 Electronics</div>
+  <div class="cat-card">🪪 IDs</div>
+  <div class="cat-card">🔑 Keys</div>
+  <div class="cat-card">🚲 Accessories</div>
+  <div class="cat-card">🛠️ Others</div>
+</div>
+
+<!-- 🖼 Featured Items (Always Visible) -->
+<h3 class="section-title">📌 Commonly Lost Items</h3>
+
+<div class="grid">
+  <div class="card">
+    <img src="/static/images/default_items/calculator.jpg">
+    <h4>Scientific Calculator</h4>
+    <p>Mostly lost near exam halls</p>
+  </div>
+
+  <div class="card">
+    <img src="/static/images/default_items/idcard.jpg">
+    <h4>College ID Card</h4>
+    <p>Check admin block & library</p>
+  </div>
+
+  <div class="card">
+    <img src="/static/images/default_items/keys.jpg">
+    <h4>Keys</h4>
+    <p>Often found near parking</p>
+  </div>
+
+  <div class="card">
+    <img src="/static/images/default_items/headphones.jpg">
+    <h4>Headphones</h4>
+    <p>Classrooms & hostels</p>
+  </div>
+</div>
+
+<!-- 🕒 Recent Activity -->
+<h3 class="section-title">🕒 Recently Reported</h3>
+
+{% if items|length == 0 %}
+<div class="empty-state">
+  <img src="/static/images/default_items/wallet.jpg">
+  <h4>No items reported yet</h4>
+  <p>Be the first to report a lost or found item</p>
+  <a href="/add"><button>Add Item</button></a>
+</div>
+{% else %}
+<div class="grid">
+{% for i in items[:5] %}
+  <div class="card">
+    <img src="{% if i[8] %}/uploads/{{ i[8] }}{% else %}/static/images/default_items/keys.jpg{% endif %}">
+    <h4>{{ i[3] }}</h4>
+    <p>📍 {{ i[5] }}</p>
+    <p>🕒 {{ i[6] | pretty_date }}</p>
+    <a href="/delete/{{ i[0] }}">
+      <button class="found">Mark as Found</button>
+    </a>
+  </div>
+{% endfor %}
+</div>
+{% endif %}
+
+{% endblock %}

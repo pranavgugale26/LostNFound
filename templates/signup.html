@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sign Up | LostNFound</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="auth-wrapper">
+  <div class="auth-card">
+    <h2>Create Account</h2>
+    <p class="subtitle">Join LostNFound</p>
+
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        <div class="popup error">{{ messages[0] }}</div>
+      {% endif %}
+    {% endwith %}
+
+    <form method="POST">
+      <input name="username" placeholder="Username" required>
+      <input type="email" name="email" placeholder="College Email" required>
+      <input type="password" name="password" placeholder="Password" required>
+
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <p class="switch">
+      Already have an account?
+      <a href="/">Login</a>
+    </p>
+  </div>
+</div>
+
+</body>
+</html>
